@@ -2,7 +2,7 @@
   "name": "blend_modes",
   "package": "blend_modes",
   "version": "1.0.0",
-  "title": "مكتبة blend_modes — مكتبة blend_modes للغة APL للغة APL",
+  "title": "مكتبة blend_modes للغة APL",
   "description": "مكتبة blend_modes للغة APL. كلمات عربية للغة APL تلف حزمة blend_modes.",
   "entry": "blend_modes_funcs.py",
   "license": "PSF-2.0",
