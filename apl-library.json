@@ -1,20 +1,20 @@
 {
-  "name": "blend_modes",
-  "package": "blend_modes",
-  "version": "1.0.0",
-  "title": "مكتبة blend_modes للغة APL",
-  "description": "مكتبة blend_modes للغة APL. كلمات عربية للغة APL تلف حزمة blend_modes.",
-  "entry": "blend_modes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blend_modes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blend_modes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blend_modes"
+ "name": "blend_modes",
+ "package": "blend_modes",
+ "version": "1.0.0",
+ "title": "مكتبة blend_modes للغة APL",
+ "description": "أنماط دمج الصور بأسماء عربية: الجمع، ودمج الحبيبات واستخراجها.",
+ "entry": "blend_modes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blend_modes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blend_modes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blend_modes"
 }
